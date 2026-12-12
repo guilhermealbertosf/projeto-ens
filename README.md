@@ -2,11 +2,7 @@
 
 **Conectando pessoas ao conhecimento por meio da tecnologia e da educação.**
 
-<p align="center">
-
 [🌐 **VISUALIZAR PROJETO**](https://guilhermealbertosf.github.io/projeto-ens/)
-
-</p>
 
 ---
 
@@ -14,7 +10,7 @@
 
 O **Ecossistema Nacional do Saber (ENS+)** é uma iniciativa educacional que propõe ampliar o acesso à educação por meio da tecnologia, oferecendo recursos digitais de aprendizagem e oportunidades de desenvolvimento educacional.
 
-O projeto foi desenvolvido durante uma formação promovida pela **Cesar School e pela Embraer**, com o propósito de explorar soluções tecnológicas voltadas à democratização do conhecimento.
+O projeto foi desenvolvido durante a formação **Programação Full-Stack**, promovida pela **Embraer em parceria com a Cesar School**, com o propósito de explorar soluções tecnológicas voltadas à democratização do conhecimento.
 
 A iniciativa propõe uma infraestrutura nacional de internet pública e gratuita para fins educacionais, priorizando regiões rurais, comunidades quilombolas, indígenas e periferias urbanas.
 
@@ -106,6 +102,20 @@ projeto-ens/
 └── README.md         # Documentação do projeto
 ```
 
+## 🎓 Formação e desenvolvimento
+
+O ENS+ foi desenvolvido durante a formação **Programação Full-Stack**, promovida pela **Embraer em parceria com a Cesar School**, em Recife (PE).
+
+Durante a formação, atuei no desenvolvimento e na integração das duas partes do projeto:
+
+- **Front-end:** desenvolvimento da interface e da experiência visual da plataforma.
+- **Back-end:** desenvolvimento da estrutura responsável pelo processamento e gerenciamento de dados.
+- **Integração:** conexão entre as partes do sistema para compor uma solução integrada.
+
+Além do desenvolvimento, participei da apresentação da proposta em formato de **Pitch de 5 minutos**, exercitando habilidades de comunicação e apresentação de soluções tecnológicas.
+
+A experiência permitiu aplicar conhecimentos de HTML, CSS, JavaScript, Python e banco de dados em um projeto com foco na democratização do acesso à educação.
+
 ## 🤝 Parcerias e iniciativas
 
 O projeto apresenta referências a iniciativas e recursos complementares, incluindo:
@@ -115,10 +125,6 @@ O projeto apresenta referências a iniciativas e recursos complementares, inclui
 - **ENS+IA**
 
 Essas iniciativas integram a proposta de ampliar as possibilidades de acesso a conteúdos e ferramentas educacionais.
-
-## 🎓 Formação
-
-Projeto desenvolvido no contexto da formação promovida pela **Cesar School e pela Embraer**.
 
 ---
 
@@ -130,10 +136,4 @@ Democratizando o conhecimento e conectando pessoas à educação.
 
 </p>
 
-<p align="center">
-
-🌐 [Acesse o projeto](https://guilhermealbertosf.github.io/projeto-ens/)
-
-💻 [Repositório no GitHub](https://github.com/guilhermealbertosf/projeto-ens)
-
-</p>
+[🌐 Acesse o projeto](https://guilhermealbertosf.github.io/projeto-ens/) · [💻 Repositório no GitHub](https://github.com/guilhermealbertosf/projeto-ens)
