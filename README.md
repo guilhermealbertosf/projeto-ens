@@ -41,7 +41,7 @@ O ENS+ é uma iniciativa educacional que propõe ampliar o acesso à educação 
 
 **Tecnologias:** HTML, CSS, JavaScript (demonstração); Python, Flask, SQLAlchemy, SQLite e Jinja (v2).
 
-## ▶️ Como executar: Passo a passo usando Linux (Ubuntu)
+## ▶️ Como executar (Ubuntu)
 
 **1. Pré-requisitos**
 ```bash
@@ -75,4 +75,4 @@ Acesse http://127.0.0.1:5000. Para parar, use `Ctrl+C`.
 O ENS+ foi desenvolvido durante a formação **Programação Full-Stack**, da **Embraer em parceria com a Cesar School**, em Recife (PE). No projeto original, atuei no front-end e no back-end e participei do pitch de 5 minutos. A v2 é uma evolução posterior, feita com auxílio de IA, que conecta interface e banco de dados.
 
 ## 👥 Autores
-TECMITOFICIAL: Brenda Zilma, David Adriel, Guilherme Alberto e Israel Domingos. Veja a [licença](LICENCE.html).
+Brenda Zilma, David Adriel, Guilherme Alberto e Israel Domingos. Veja a [licença](LICENSE.md).

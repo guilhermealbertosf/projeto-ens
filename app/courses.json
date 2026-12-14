@@ -1,0 +1,189 @@
+[
+ {
+  "slug": "portugues",
+  "nome": "Português",
+  "horas": 80,
+  "niveis": [
+   {
+    "nome": "Nível Básico",
+    "publico": "Ensino Fundamental - Anos Iniciais e Finais",
+    "licoes": [
+     {
+      "titulo": "Leitura e Interpretação",
+      "topicos": [
+       "Leitura de textos curtos (fábulas, quadrinhos, parlendas)",
+       "Identificação de personagens, tempo e espaço",
+       "Compreensão literal (o que está escrito)",
+       "Sequência lógica de eventos",
+       "Intenção comunicativa (avisos, bilhetes, propagandas)"
+      ]
+     },
+     {
+      "titulo": "Gramática",
+      "topicos": [
+       "Frase, oração e período",
+       "Pontuação básica (ponto, vírgula, exclamação, interrogação)",
+       "Ortografia (escrita correta das palavras)",
+       "Sinais gráficos: acentuação",
+       "Encontro vocálico e consonantal",
+       "Dígrafos",
+       "Sílaba tônica"
+      ]
+     },
+     {
+      "titulo": "Classes gramaticais (introdução)",
+      "topicos": [
+       "Substantivo: comum, próprio, coletivo",
+       "Adjetivo: características dos seres",
+       "Verbo no presente, passado e futuro",
+       "Pronomes pessoais",
+       "Artigos definidos e indefinidos",
+       "Numerais simples"
+      ]
+     },
+     {
+      "titulo": "Produção textual",
+      "topicos": [
+       "Escrever pequenos textos (bilhete, convite, carta pessoal)",
+       "Descrição de objetos e pessoas",
+       "Organização em parágrafo",
+       "Coesão temporal (uso correto de verbos no tempo)"
+      ]
+     }
+    ]
+   },
+   {
+    "nome": "Nível Intermediário",
+    "publico": "Ensino Fundamental Final e Ensino Médio",
+    "licoes": [
+     {
+      "titulo": "Leitura e Interpretação",
+      "topicos": [
+       "Leitura crítica de textos verbais e não verbais (tirinhas, charges, propagandas)",
+       "Inferência (ler nas entrelinhas)",
+       "Figuras de linguagem",
+       "Gêneros textuais: carta, notícia, crônica, poema, relato, e-mail"
+      ]
+     },
+     {
+      "titulo": "Gramática",
+      "topicos": [
+       "Morfologia: todas as classes gramaticais",
+       "Sintaxe: sujeito e predicado",
+       "Termos essenciais e acessórios da oração",
+       "Complementos verbais (objeto direto/indireto)",
+       "Adjuntos adnominais e adverbiais",
+       "Aposto e vocativo",
+       "Concordância verbal e nominal",
+       "Regência verbal e nominal",
+       "Colocação pronominal (próclise, ênclise, mesóclise)",
+       "Crase"
+      ]
+     },
+     {
+      "titulo": "Produção textual",
+      "topicos": [
+       "Introdução à dissertação argumentativa",
+       "Carta argumentativa",
+       "Narração e descrição com coesão e coerência",
+       "Uso de conectivos e pronomes de retomada"
+      ]
+     }
+    ]
+   },
+   {
+    "nome": "Nível Avançado",
+    "publico": "Ensino Médio, Vestibulares e Concursos",
+    "licoes": [
+     {
+      "titulo": "Literatura",
+      "topicos": [
+       "Escolas literárias: Trovadorismo, Humanismo, Classicismo, Barroco, Arcadismo",
+       "Romantismo, Realismo / Naturalismo / Parnasianismo",
+       "Simbolismo, Pré-modernismo, Modernismo (1ª, 2ª e 3ª fases), Pós-modernismo",
+       "Autores e obras principais (Machado de Assis, Clarice Lispector, Drummond, etc.)",
+       "Análise literária e intertextualidade"
+      ]
+     },
+     {
+      "titulo": "Interpretação de texto (nível avançado)",
+      "topicos": [
+       "Discurso direto e indireto",
+       "Análise de argumentos e pontos de vista",
+       "Ironia, ambiguidade, intertextualidade",
+       "Interpretação filosófica ou crítica de textos",
+       "Texto dissertativo-argumentativo com múltiplas vozes"
+      ]
+     },
+     {
+      "titulo": "Gramática (nível avançado)",
+      "topicos": [
+       "Funções da linguagem",
+       "Tipos de discurso: direto, indireto e indireto livre",
+       "Análise sintática completa",
+       "Orações subordinadas (adverbiais, substantivas, adjetivas)",
+       "Período composto por coordenação e subordinação",
+       "Ambiguidade sintática e semântica",
+       "Variação linguística: regional, social, histórica",
+       "Tipos de sujeito e predicado"
+      ]
+     },
+     {
+      "titulo": "Redação Avançada (ENEM e vestibulares)",
+      "topicos": [
+       "Estrutura da dissertação argumentativa",
+       "Tese, argumentos e contra-argumentos",
+       "Estratégias argumentativas: comparação, causa e consequência, enumeração",
+       "Coesão textual: elipse, anáfora, conectivos",
+       "Proposta de intervenção (no ENEM)",
+       "Adequação à norma padrão"
+      ]
+     }
+    ]
+   }
+  ],
+  "video": "_-nX0aWcHlw"
+ },
+ {
+  "slug": "matematica",
+  "nome": "Matemática",
+  "horas": 80,
+  "niveis": []
+ },
+ {
+  "slug": "ingles",
+  "nome": "Inglês",
+  "horas": 65,
+  "niveis": []
+ },
+ {
+  "slug": "quimica",
+  "nome": "Química",
+  "horas": 80,
+  "niveis": []
+ },
+ {
+  "slug": "fisica",
+  "nome": "Física",
+  "horas": 80,
+  "niveis": []
+ },
+ {
+  "slug": "historia",
+  "nome": "História",
+  "horas": 65,
+  "niveis": []
+ },
+ {
+  "slug": "filosofia",
+  "nome": "Filosofia",
+  "horas": 65,
+  "niveis": []
+ },
+ {
+  "slug": "arte",
+  "nome": "Artes",
+  "horas": 65,
+  "niveis": []
+ }
+]

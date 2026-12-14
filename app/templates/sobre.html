@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Sobre{% endblock %}
+{% block content %}
+<article class="wrap narrow">
+  <h1>Quem somos</h1>
+  <p>O ENS+ é uma proposta de ecossistema educacional criada na formação Programação Full-Stack da Embraer com a Cesar School, em Recife.</p>
+  <h2>A proposta</h2>
+  <p>Uma infraestrutura nacional de internet pública e gratuita para fins educacionais, com foco inicial em zonas rurais, comunidades quilombolas, indígenas e periferias urbanas, além de chips com dados móveis para estudantes e professores, em parceria com operadoras.</p>
+  <h2>Recursos planejados</h2>
+  <p>Ainda não estão disponíveis:</p>
+  <ul>
+    <li>Videoaulas interativas, jogos educativos e realidade aumentada.</li>
+    <li>Trilhas personalizadas e biblioteca digital.</li>
+    <li>ENS+IA: diagnóstico de dificuldades, planos de estudo e tutoria.</li>
+  </ul>
+  <p>Iniciativas relacionadas: Book Station e Biblioteca do Estudante.</p>
+  {% if current_user.is_authenticated %}
+  <details><summary>Excluir minha conta</summary>
+    <form method="post" action="{{ url_for('excluir') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn">Excluir conta e progresso</button></form>
+  </details>
+  {% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}{{ c.nome }}{% endblock %}
+{% block content %}
+<article class="wrap narrow">
+  <h1>{{ c.nome }}</h1>
+  <p>Carga horária: {{ c.horas }} h</p>
+  {% if not c.niveis %}
+    <p>O conteúdo deste curso ainda está em preparação. <a href="{{ url_for('curso', slug='portugues') }}">Comece por Português</a>.</p>
+  {% else %}
+    {% if current_user.is_authenticated %}<p><progress max="100" value="{{ pct }}"></progress> {{ pct }}% concluído</p>
+    {% else %}<p><a href="{{ url_for('cadastro') }}">Crie uma conta</a> para salvar seu progresso.</p>{% endif %}
+    {% if c.video %}<iframe src="https://www.youtube-nocookie.com/embed/{{ c.video }}" title="Aula de introdução" loading="lazy" allowfullscreen></iframe>{% endif %}
+    {% for n in c.niveis %}
+      {% set i = loop.index0 %}
+      <h2>{{ n.nome }}</h2><p>{{ n.publico }}</p>
+      {% for l in n.licoes %}
+        {% set key = c.slug ~ ':' ~ i ~ ':' ~ loop.index0 %}
+        <section class="lesson {{ 'done' if key in done }}" id="l{{ i }}-{{ loop.index0 }}">
+          <details><summary>{{ l.titulo }}</summary><ul>{% for t in l.topicos %}<li>{{ t }}</li>{% endfor %}</ul></details>
+          {% if current_user.is_authenticated %}
+          <form method="post" action="{{ url_for('marcar', slug=c.slug, level=i, item=loop.index0) }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <button class="link">{{ 'Desmarcar' if key in done else 'Marcar como concluída' }}</button>
+          </form>
+          {% endif %}
+        </section>
+      {% endfor %}
+    {% endfor %}
+  {% endif %}
+</article>
+{% endblock %}

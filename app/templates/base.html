@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Ecossistema Nacional do Saber{% endblock %} | ENS+</title>
+  <link rel="icon" href="{{ url_for('static', filename='img/logo-ens.png') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="wrap">
+    <a class="logo" href="{{ url_for('index') }}">ENS<b>+</b></a>
+    <nav>
+      <a href="{{ url_for('index') }}#cursos">Cursos</a>
+      <a href="{{ url_for('sobre') }}">Sobre</a>
+      {% if current_user.is_authenticated %}
+        <form method="post" action="{{ url_for('sair') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="link">Sair</button></form>
+      {% else %}
+        <a href="{{ url_for('entrar') }}">Entrar</a>
+        <a class="btn" href="{{ url_for('cadastro') }}">Criar conta</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main id="conteudo">
+    {% for m in get_flashed_messages() %}<p class="wrap flash" role="alert">{{ m }}</p>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  <footer><div class="wrap">ENS+ · Brenda Zilma, David Adriel, Guilherme Alberto e Israel Domingos · <a href="mailto:tecmitoficial@gmail.com">tecmitoficial@gmail.com</a></div></footer>
+</body>
+</html>

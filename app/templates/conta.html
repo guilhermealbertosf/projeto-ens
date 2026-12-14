@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Criar conta' if novo else 'Entrar' }}{% endblock %}
+{% block content %}
+<div class="wrap form">
+  <h1>{{ 'Criar conta' if novo else 'Entrar' }}</h1>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    {% if novo %}<label>Nome <input name="name" autocomplete="name" maxlength="80" required value="{{ request.form.name }}"></label>{% endif %}
+    <label>E-mail <input type="email" name="email" autocomplete="email" required value="{{ request.form.email }}"></label>
+    <label>Senha <input type="password" name="password" required {% if novo %}minlength="8" autocomplete="new-password"{% else %}autocomplete="current-password"{% endif %}></label>
+    <button class="btn">{{ 'Criar conta' if novo else 'Entrar' }}</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Com a ENS+ você escolhe o seu futuro.</h1>
+    <p>Educação digital gratuita, do letramento básico à preparação para o trabalho.</p>
+    <a class="btn gold" href="#cursos">Ver cursos</a>
+  </div>
+  <ol class="trail">
+    <li><strong>Básico</strong> Alfabetização digital, letramento e fundamentos.</li>
+    <li><strong>Intermediário</strong> Currículo, cidadania digital e competências profissionais.</li>
+    <li><strong>Avançado</strong> Tecnologia, ciência de dados, robótica e mercado de trabalho.</li>
+  </ol>
+</div></section>
+<section class="wrap" id="cursos">
+  <h2>Cursos</h2>
+  <div class="grid">
+    {% for c in courses %}
+    <a class="card" href="{{ url_for('curso', slug=c.slug) }}">
+      <img src="{{ url_for('static', filename='img/' ~ c.slug ~ '.jpg') }}" alt="" loading="lazy" width="400" height="400">
+      <strong>{{ c.nome }}</strong>
+      <span>{{ c.horas }} h · {% if c.niveis %}disponível{% else %}em preparação{% endif %}</span>
+      {% if current_user.is_authenticated and c.niveis %}<progress max="100" value="{{ pct[c.slug] }}" aria-label="Progresso">{{ pct[c.slug] }}%</progress>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
